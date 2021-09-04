@@ -10,7 +10,8 @@ A web app that displays poll questions will allow a user to select poll question
 
 ## Acceptance Criteria
 
-1. All features have been implemented perform as described
-2. All navigation links work correctly
+1. The web app can run and display the list of all active polls.
+2. A web app allows the user to vote and submit the answer on active polls.
 3. Application passes all unit tests
-4. All code committed to Github on the 'interation1' branch and merged into 'master'.
+4. The web app must show the results of voting for each poll question.
+5. All code committed to Github on the 'interation1' branch and merged into 'master'.
