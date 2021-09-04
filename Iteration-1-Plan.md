@@ -1,6 +1,5 @@
 ## Goal
-A working web app displays poll questions, allow a visitor to select a poll question and choose a
-response from a list of choices.  Visitors can submit a choice, and a vote is recorded for that choice
+A web app that displays poll questions will allow a user to select poll questions and select the answer from a choice and then submit it. A vote is recorded for that choice
 
 ## Features
 
