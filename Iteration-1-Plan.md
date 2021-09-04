@@ -4,9 +4,10 @@ response from a list of choices.  Visitors can submit a choice, and a vote is re
 
 ## Features
 
-1.
-2.
-3.
+1. Users can see the list of all active polls.
+2. Users can choose a poll and see the poll's questions.
+3. Users can submit a vote for a poll question
+4. Users can view the results of voting for the poll's questions.
 
 ## Acceptance Criteria
 
