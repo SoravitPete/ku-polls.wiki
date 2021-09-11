@@ -1,5 +1,5 @@
 ## Goal
-*A Web app should show the ending date for voting and show the error message for someone navigates to the polls detail page for a poll when voting is not allowed
+* A Web app should show the ending date for voting and show the error message for someone navigates to the polls detail page for a poll when voting is not allowed
 
 ## Features
 
